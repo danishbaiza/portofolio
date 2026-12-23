@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio | IT Student &amp; Web Developer</title>
+<meta name="claude:search" content="A personal portfolio website for an IT student, web developer and network engineer. Visitors browse skills, projects, experience and contact links on a black, white and red layout with moving particles.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header><nav class="wrap">
+ <a class="logo" href="#home" data-t="name"></a>
+ <div id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+ <button id="burger" aria-label="Buka menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+</nav></header>
+
+<main class="wrap">
+<div class="hero" id="home">
+ <div class="intro">
+  <p class="hello">HELLO, I’M</p>
+  <h1 data-t="name"></h1>
+  <p class="role">IT STUDENT | WEB DEVELOPER | NETWORK ENGINEER</p>
+  <p class="desc">Siswa SMK jurusan Teknik Komputer dan Jaringan yang senang membangun website, merancang jaringan, dan merakit perangkat IoT.</p>
+  <div class="btns"><a class="btn red" href="#projects">View My Projects <i data-lucide="arrow-down"></i></a><a class="btn" href="#contact">Contact Me</a></div>
+ </div>
+ <div class="photo" data-photo>Tempat foto asli kamu<br>(foto.jpg, rasio 4:5)</div>
+</div>
+
+<section id="about"><h2 class="rv">About Me</h2>
+ <div class="about rv">
+  <div class="photo" data-photo>Foto profil</div>
+  <div>
+   <h3 data-t="name"></h3>
+   <p class="status">Siswa SMK, Teknik Komputer dan Jaringan (TKJ)</p>
+   <p>Saya tertarik pada programming, networking, dan teknologi yang bisa dipakai untuk menyelesaikan masalah nyata, dari halaman web sampai konfigurasi router.</p>
+   <p>Saya belajar dengan cara mempraktikkan: membuat, menguji, mencari penyebab error, lalu memperbaikinya. Saat ini saya terus mendalami pengembangan web, administrasi server Linux, dan sistem berbasis mikrokontroler.</p>
+  </div>
+ </div>
+</section>
+
+<section id="skills"><h2 class="rv">My Skills</h2><div class="skills rv" id="skillList"></div></section>
+<section id="projects"><h2 class="rv">My Projects</h2><div class="projects" id="projectList"></div></section>
+<section id="experience"><h2 class="rv">Experience</h2><div class="time" id="expList"></div></section>
+<section id="contact"><h2 class="rv">Contact</h2>
+ <div class="links rv" id="contactList"></div>
+ <a class="btn red rv" data-mail>Contact Me <i data-lucide="send"></i></a>
+</section>
+</main>
+
+<footer><div class="wrap"><strong data-t="name"></strong><span>© <span id="year"></span> All rights reserved.</span><div id="social"></div></div></footer>
+<dialog id="modal"></dialog>
+
+<script src="assets/vendor/lucide.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
